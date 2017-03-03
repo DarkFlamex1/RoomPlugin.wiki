@@ -1,1 +1,7 @@
-Yeah, Once I get around adding the scripts ill finish this :100: 
+# Methods
+
+Room Create:
+`public void RoomCreate(string name, int MaxPlayers)`
+
+Room Join:
+`public void RoomJoin(string name)`
